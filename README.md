@@ -51,18 +51,13 @@ To investigate whether the writing system affects multilingual language models' 
 
 ### Dataset
 
-The experiment uses 50 Karakalpak sentences. Each sentence is represented in both Latin and Cyrillic scripts.
+The experiment uses 200 Karakalpak sentences. Each sentence is represented in both Latin and Cyrillic scripts.
 
-This produces 100 sentence representations:
-- 50 Latin-script sentences.
-- 50 Cyrillic-script sentences.
 
 
 ### Methodology
 
-1. Collect 50 Karakalpak sentences.
-2. Convert each sentence into both Latin and Cyrillic scripts.
-3. Manually verify that the two versions preserve the same meaning.
+1. Collect  Karakalpak sentences.
 4. Provide both script versions to mBERT.
 5. Evaluate the models using masked language modeling (MLM).
 6. Mask one word in each sentence and ask the model to predict the missing word.
@@ -75,14 +70,13 @@ This produces 100 sentence representations:
 
 
 
- |
 
 ## Research Questions
 
 1. Can multilingual language models distinguish grammatically correct and incorrect Karakalpak sentences?
-2. How well do mBERT and XLM-RoBERTa capture Karakalpak grammatical structures?
+2. How well do mBERT capture Karakalpak grammatical structures?
 3. Does the writing system (Latin or Cyrillic) affect model performance?
-4. Do mBERT and XLM-RoBERTa perform differently on Karakalpak?
+4. Do mBERT perform differently on Karakalpak?
 
 ## Limitations
 
