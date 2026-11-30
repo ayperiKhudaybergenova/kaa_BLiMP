@@ -9,8 +9,8 @@
 
 # Latin vs. Cyrillic script comparison for Karakalpak.
 
-Collect 50 Karakalpak sentences.
-Convert each sentence into both Latin and Cyrillic scripts
+1.Collect 50 Karakalpak sentences.
+2.Convert each sentence into both Latin and Cyrillic scripts
 Check that both versions have the same meaning.
 Test mBERT and XLM-RoBERTa on both versions.
 Compare their grammatical scores and accuracy.
