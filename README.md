@@ -6,3 +6,11 @@
 4. Compare its choice with the correct answer.
 5. Save all predictions and explanations in results_kaa_gr.csv.
 6. Calculate accuracy and save incorrect predictions separately.
+
+# Latin vs. Cyrillic script comparison for Karakalpak.
+
+Collect 50 Karakalpak sentences.
+Convert each sentence into both Latin and Cyrillic scripts
+Check that both versions have the same meaning.
+Test mBERT and XLM-RoBERTa on both versions.
+Compare their grammatical scores and accuracy.
