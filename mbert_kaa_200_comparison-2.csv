@@ -1,0 +1,3 @@
+﻿Script,Evaluated examples,Skipped examples,Top-1 accuracy (%),Top-5 accuracy (%)
+Cyrillic,37,163,8.11,18.92
+Latin,34,166,14.71,26.47
